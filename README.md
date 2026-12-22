@@ -7,4 +7,4 @@ Pages publiées avec GitHub Pages pour l'app développeur TikTok :
 - `privacy.html` : politique de confidentialité (Privacy Policy URL)
 
 Le fichier de vérification fourni par TikTok (`tiktok*.txt`) se met à la racine de ce dépôt.
-Remplace `CONTACT_EMAIL` dans les 3 pages par une adresse de contact.
+Contact : clip2zgeg.contact@gmail.com
